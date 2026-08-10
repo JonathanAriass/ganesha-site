@@ -15,9 +15,6 @@ export default defineConfig({
 			social: [
 				{ icon: 'github', label: 'GitHub', href: 'https://github.com/JonathanAriass/Ganesha' },
 			],
-			editLink: {
-				baseUrl: 'https://github.com/JonathanAriass/ganesha-site/edit/main/',
-			},
 			customCss: ['./src/styles/custom.css'],
 			sidebar: [
 				{ label: 'Getting Started', slug: 'getting-started' },
