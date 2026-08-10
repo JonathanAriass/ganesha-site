@@ -1,0 +1,23 @@
+---
+title: Keyboard Shortcuts
+description: Every keyboard chord in Ganesha.
+---
+
+Ganesha is built to be driven from the keyboard. On Windows and Linux, swap ⌘ for Ctrl.
+
+| Chord | Action |
+|---|---|
+| ⌘K / Ctrl+K | Command palette |
+| ⌘T / Ctrl+T | New query tab |
+| ⌘W / Ctrl+W | Close tab |
+| ⇧⌘W | Close window |
+| ⌘, / Ctrl+, | Settings |
+| ⌘S / Ctrl+S | Save query as snippet |
+| ⌘↵ in editor | Run selection → statement at cursor → whole tab |
+| ⇧⌘↵ in editor | Run all statements |
+| Esc | Close overlay |
+
+:::tip[Start with ⌘K]
+The command palette fuzzy-jumps to connections, tables and collections, saved queries, and
+actions — it's the fastest way around the app.
+:::

@@ -1,0 +1,17 @@
+/* Ganesha — a warm saffron/amber accent layered over Starlight's defaults. */
+:root {
+	--sl-color-accent-low: #472a00;
+	--sl-color-accent: #e08a1e;
+	--sl-color-accent-high: #ffd7a1;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #ffe3bf;
+	--sl-color-accent: #ba6b00;
+	--sl-color-accent-high: #4d2c00;
+}
+
+/* A little presence for the hero logo on the splash page. */
+.hero img {
+	filter: drop-shadow(0 8px 30px rgba(224, 138, 30, 0.25));
+}

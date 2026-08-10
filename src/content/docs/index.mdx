@@ -1,0 +1,86 @@
+---
+title: Ganesha
+description: A fast, modern, cross-platform database client for PostgreSQL, MySQL, MariaDB and MongoDB — with an on-device AI assistant.
+template: splash
+hero:
+  tagline: One window for PostgreSQL, MySQL, MariaDB and MongoDB — Monaco-powered query tabs, in-place editing, and an AI assistant that runs entirely on your machine.
+  image:
+    file: ../../assets/hero.png
+  actions:
+    - text: Get started
+      link: /getting-started/
+      icon: right-arrow
+    - text: Download
+      link: https://github.com/JonathanAriass/Ganesha/releases/latest
+      icon: external
+      variant: secondary
+    - text: GitHub
+      link: https://github.com/JonathanAriass/Ganesha
+      icon: github
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Install in one line
+
+On macOS (Apple Silicon), with [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask ganesha
+```
+
+The build is signed and notarized by Apple, so it opens with no warnings. Prefer no package manager? Grab the `.zip` from the [Releases page](https://github.com/JonathanAriass/Ganesha/releases/latest) and drag `Ganesha.app` to Applications.
+
+## What it does
+
+<CardGrid>
+	<Card title="Four engines, one app" icon="seti:db">
+		Create, test and color-code connections for **PostgreSQL, MySQL, MariaDB and
+		MongoDB**. Passwords and SSH secrets are encrypted with the OS keychain and
+		are write-only — no channel can read one back into the UI.
+	</Card>
+	<Card title="Explore & query" icon="magnifier">
+		A schema browser, Monaco query tabs with per-engine language, and
+		schema-aware autocomplete. Run the selection, the statement under the cursor,
+		or the whole tab with one chord.
+	</Card>
+	<Card title="Edit in place" icon="pencil">
+		Double-click a cell to edit. Changes stage as pending and commit in a review
+		dialog as one transaction — across all four engines, including nested Mongo
+		values in the JSON tree.
+	</Card>
+	<Card title="On-device AI assistant" icon="comment">
+		A built-in chat powered by a local GGUF model — grounded with your live
+		schema, crash-isolated in its own process, and completely offline. **No data
+		ever leaves the app.**
+	</Card>
+	<Card title="SSH tunnels & jump hosts" icon="puzzle">
+		Reach a database through one or more SSH hops (bastion → private host),
+		configured per connection. The tunnel opens in the main process; the drivers
+		connect through it unchanged.
+	</Card>
+	<Card title="Read-only, enforced twice" icon="approve-check-circle">
+		Flip one switch and every query path is guarded — a statement guard **and** a
+		server-side read-only transaction. Point it at production and explore without
+		fear.
+	</Card>
+</CardGrid>
+
+## Built to feel quick and trustworthy
+
+Ganesha is a desktop client for the four databases people actually reach for. It's an
+Electron + React app with a Monaco editor, a virtualized results grid, and a ⌘K palette —
+without the heft of a classic Java client. Credentials never leave the main process in a
+plaintext-readable form, and the AI assistant runs fully on-device.
+
+<CardGrid>
+	<Card title="New here?" icon="open-book">
+		Start with [Getting Started](/getting-started/) to install the app and make
+		your first connection.
+	</Card>
+	<Card title="Want the details?" icon="setting">
+		Dive into [Connecting](/connecting/), [Querying](/querying/) and the
+		[AI Assistant](/ai-assistant/).
+	</Card>
+</CardGrid>
