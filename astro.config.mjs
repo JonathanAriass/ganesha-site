@@ -9,7 +9,7 @@ export default defineConfig({
 		starlight({
 			title: 'Ganesha',
 			description:
-				'A fast, modern, cross-platform database client for PostgreSQL, MySQL, MariaDB and MongoDB — with an on-device AI assistant.',
+				'A fast, modern database client for PostgreSQL, MySQL, MariaDB and MongoDB — with an on-device AI assistant.',
 			logo: { src: './src/assets/logo.png', alt: 'Ganesha' },
 			favicon: '/favicon.png',
 			social: [

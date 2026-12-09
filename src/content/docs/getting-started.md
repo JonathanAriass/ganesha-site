@@ -35,20 +35,15 @@ step doesn't exist and `brew install --cask jonathanariass/tap/ganesha` works on
 
 ### Direct download
 
-Prefer not to use a package manager? Download the latest build from the
-[**Releases**](https://github.com/JonathanAriass/Ganesha/releases/latest) page:
+Prefer not to use a package manager? Download `Ganesha-<version>-arm64.zip` from the
+[**Releases**](https://github.com/JonathanAriass/Ganesha/releases/latest) page, unzip it and
+drag `Ganesha.app` to Applications.
 
-| Platform | Artifact |
-|---|---|
-| macOS (Apple Silicon) | `.zip` — unzip and drag `Ganesha.app` to Applications |
-| Windows | `.exe` (NSIS installer) |
-| Linux | `.AppImage` / `.deb` |
-
-:::caution[Platform support]
-The macOS build is the one exercised on every release. The Windows and Linux targets are
-configured but largely untested — if you hit trouble,
-[build from source](https://github.com/JonathanAriass/Ganesha#build-from-source), and
-reports and PRs are very welcome.
+:::caution[macOS on Apple Silicon only]
+Releases ship one build: macOS for Apple Silicon. There is no Windows, Linux or Intel Mac
+download. The project has packaging targets for Windows and Linux, but they are untested —
+to try them, [build from source](https://github.com/JonathanAriass/Ganesha#build-from-source).
+Reports and PRs are very welcome.
 :::
 
 ## Your first connection

@@ -3,7 +3,7 @@ title: Keyboard Shortcuts
 description: Every keyboard chord in Ganesha.
 ---
 
-Ganesha is built to be driven from the keyboard. On Windows and Linux, swap ⌘ for Ctrl.
+Ganesha is built to be driven from the keyboard. In a build for Windows or Linux, Ctrl takes the place of ⌘.
 
 | Chord | Action |
 |---|---|
