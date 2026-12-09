@@ -7,6 +7,11 @@ Every release of Ganesha, newest first. Builds are on the
 [Releases page](https://github.com/JonathanAriass/Ganesha/releases); with Homebrew, run
 `brew upgrade --cask ganesha` to get the latest one.
 
+## 1.1.2 — 9 December 2026
+
+- **Port in the sidebar.** Each connection in the sidebar shows its port after the name, with
+  the engine, host and port on hover — handy when several connections share a host.
+
 ## 1.1.1 — 2 December 2026
 
 - **Add, duplicate and delete rows.** Pick rows from the new row-number gutter (Shift for a
