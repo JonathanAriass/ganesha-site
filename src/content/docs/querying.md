@@ -14,8 +14,17 @@ VS Code — tuned per database with custom Midnight and Daylight themes.
   tabs, and the open tabs themselves survive an app restart (text only; nothing re-runs on
   launch).
 - **Organize them** — double-click a tab to rename it; right-click for close actions (close
-  others / to the right / to the left / all). Open tabs against more than one server and they
-  group into a two-level strip: pick a server, see its tabs.
+  others / to the right / to the left / all). Tabs sit in one strip with an
+  **All tabs / This connection** switch, so with several servers open you can see everything
+  or just the active connection's tabs.
+- **Split the view** — drag a tab onto the editor body, or use the Split button, to work in
+  two panes side by side; drag tabs to reorder them or move them across.
+
+## The environment bar
+
+Under the tab strip, each pane names its **connection**, its **mode** ("Read-only — writes are
+blocked" or "Edits stage until you commit") and its **host**, and carries the run controls:
+Refresh, Save, Run all, Run and Cancel.
 
 ## Schema-aware autocomplete
 
@@ -35,10 +44,18 @@ Autocomplete knows your schema, not just SQL keywords:
 
 ## Saved queries & history
 
-- Name a snippet with **⌘S** (or the ☆ button) and it lives in the sidebar and the ⌘K
-  palette, **per connection**. Click one to open it in a fresh tab and run it.
+- Save a query with the **Save** button in the environment bar and it lives in the sidebar's
+  **Saved** view and the ⌘K palette, **per connection**. Click one to open it in a fresh tab
+  and run it.
 - Every run is recorded — success or failure — and can be loaded back into a tab with one
-  click from history.
+  click from the sidebar's **History** view.
+
+## Table info and schema diagram
+
+- **Table info** opens a tab with a table's columns, indexes, foreign keys, constraints and
+  size.
+- The **schema diagram** draws the tables of a connection and the relationships between
+  them, with pan and zoom.
 
 ## MongoDB input modes
 
@@ -57,7 +74,7 @@ db.users.find({ active: true }).sort({ createdAt: -1 }).limit(5)
 ## Telescope inspector
 
 Connect to a Laravel app's database with [Telescope](https://laravel.com/docs/telescope)
-installed and a **🔭 button** (also in the ⌘K palette) opens a built-in inspector.
+installed and a **telescope button** (also in the ⌘K palette) opens a built-in inspector.
 
 - Browse every entry type — requests, queries, exceptions, jobs, mail, logs and more — in a
   virtualized list with per-type detail panes (request headers/payload/response, SQL +

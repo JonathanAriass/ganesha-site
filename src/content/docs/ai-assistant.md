@@ -3,7 +3,8 @@ title: AI Assistant
 description: An on-device, schema-grounded AI assistant that drafts queries against your real tables — no data leaves the app.
 ---
 
-Ganesha has a built-in chat assistant that runs **entirely on your machine**. It's powered by
+Ganesha has a built-in chat assistant, in the dock on the right, that runs **entirely on
+your machine**. It's powered by
 a GGUF model you download and run locally via
 [node-llama-cpp](https://node-llama-cpp.withcat.ai/) — **no data ever leaves the app**.
 

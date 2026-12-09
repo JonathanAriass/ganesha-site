@@ -23,6 +23,7 @@ export default defineConfig({
 				{ label: 'Results & Editing', slug: 'results-editing' },
 				{ label: 'AI Assistant', slug: 'ai-assistant' },
 				{ label: 'Keyboard Shortcuts', slug: 'keyboard-shortcuts' },
+				{ label: 'Changelog', slug: 'changelog' },
 			],
 		}),
 	],
